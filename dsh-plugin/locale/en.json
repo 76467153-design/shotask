@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ShotAsk screenshot switch",
+    "description": "Adds a ShotAsk switch to the conversation composer. Turning it on starts the Windows screenshot helper for extracting text or summarizing images; turning it off stops it."
+  }
+}

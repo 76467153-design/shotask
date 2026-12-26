@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# 本地密钥与配置文件，绝不提交
+config.json
+.env
